@@ -9,6 +9,28 @@
       
       <item>
         <category></category>
+        <title>AI in Production: Sampling, Labeling and Detecting Drift Before Your Customers Do</title>
+        <description></description>
+        <pubDate>Nov 2026</pubDate>
+        <link>https://iamaatoh.com/talks/devfest-skopje-2026.html </link>
+        <guid isPermaLink="true">https://iamaatoh.com/talks/devfest-skopje-2026.html</guid>
+      </item>
+      
+    
+      
+      <item>
+        <category></category>
+        <title>AI Doesn't Crash, It Drifts: Building continuous evaluation loops for AI Pipelines</title>
+        <description></description>
+        <pubDate>Nov 2026</pubDate>
+        <link>https://iamaatoh.com/talks/devfest-faro-2026.html </link>
+        <guid isPermaLink="true">https://iamaatoh.com/talks/devfest-faro-2026.html</guid>
+      </item>
+      
+    
+      
+      <item>
+        <category></category>
         <title>AI Doesn't Crash, It Drifts: Building continuous evaluation loops for AI Pipelines</title>
         <description></description>
         <pubDate>Nov 2026</pubDate>
@@ -36,28 +58,6 @@
         <pubDate>Sep 2026</pubDate>
         <link>https://iamaatoh.com/talks/building-a-distributed-multiagent-gdg-skopje.html </link>
         <guid isPermaLink="true">https://iamaatoh.com/talks/building-a-distributed-multiagent-gdg-skopje.html</guid>
-      </item>
-      
-    
-      
-      <item>
-        <category></category>
-        <title>AI in Production: Sampling, Labeling and Detecting Drift Before Your Customers Do</title>
-        <description></description>
-        <pubDate>Aug 2026</pubDate>
-        <link>https://iamaatoh.com/talks/detecting-drift-gdg-stuttgart.html </link>
-        <guid isPermaLink="true">https://iamaatoh.com/talks/detecting-drift-gdg-stuttgart.html</guid>
-      </item>
-      
-    
-      
-      <item>
-        <category></category>
-        <title>Agents to Zero: Experiments with Serverless Multi-Agent Architectures on Google Cloud</title>
-        <description></description>
-        <pubDate>Mar 2026</pubDate>
-        <link>https://iamaatoh.com/talks/agents-to-zero-gdg-saarbrucken.html </link>
-        <guid isPermaLink="true">https://iamaatoh.com/talks/agents-to-zero-gdg-saarbrucken.html</guid>
       </item>
       
     
