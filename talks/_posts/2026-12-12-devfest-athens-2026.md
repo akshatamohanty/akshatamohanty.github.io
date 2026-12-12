@@ -5,5 +5,6 @@ where: DevFest Athens, Athens, Greece
 date: 2026-12-12
 external_url: https://gdg.community.dev/events/details/google-gdg-athens-presents-devfest-athens-2026-edition/
 slides: https://docs.google.com/presentation/d/e/2PACX-1vToa8KflF9WQ0ohhDagKV6BxXlhiYkKc5hyBIe5iZlAUOuRwoXRDvOisfCv0yHbLVwx-LC9xsvYsQ_8/pub?start=false&loop=false&delayms=3000
+source_code: https://github.com/akshatamohanty/deploying-agents/tree/main/detecting-drift
 embed: <iframe src="https://docs.google.com/presentation/d/e/2PACX-1vToa8KflF9WQ0ohhDagKV6BxXlhiYkKc5hyBIe5iZlAUOuRwoXRDvOisfCv0yHbLVwx-LC9xsvYsQ_8/pubembed?start=false&loop=false&delayms=3000" frameborder="0" width="320" height="200" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
 ---

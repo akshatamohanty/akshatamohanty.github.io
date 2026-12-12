@@ -25,6 +25,11 @@
       <a class="has-text-info is-text-6 is-italic" href="{{ post.slides }}" target="_blank" rel="noopener noreferrer">
         [Slides]
       </a>
+      {% if post.source_code %}
+      <a class="has-text-info is-text-6 is-italic" href="{{ post.source_code }}" target="_blank" rel="noopener noreferrer">
+        [Source Code]
+      </a>
+      {% endif %}
     </span>
   </span>
 </li>
